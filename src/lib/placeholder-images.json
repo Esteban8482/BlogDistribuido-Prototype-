@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "professor-avatar",
+      "description": "Avatar for Professor Anya Sharma",
+      "imageUrl": "https://picsum.photos/seed/prof-anya/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "student-avatar",
+      "description": "Avatar for student Ben Carter",
+      "imageUrl": "https://picsum.photos/seed/student-ben/100/100",
+      "imageHint": "man portrait"
+    }
+  ]
 }
